@@ -1,0 +1,12 @@
+animal = "   cErdo fEliz"    
+print(animal.upper())
+print(animal.lower())
+print(animal.strip().capitalize())
+print(animal.title())
+print(animal.strip())
+print(animal.lstrip())
+print(animal.rstrip())
+print(animal.find("fE"))
+print(animal.replace("fEliz","anal"))
+print("fEliz" in animal)
+print("fEliz" not in animal)

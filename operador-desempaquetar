@@ -1,0 +1,14 @@
+lista= [1,2,3,4]
+lista2=[4,5,6]
+
+combinada=["Hola",*lista,"que tal",*lista2]
+print(combinada)
+
+
+punto=[
+    {"x":2},
+    {"y":15},
+]
+
+nuevopunto={**punto}
+print(nuevopunto)
